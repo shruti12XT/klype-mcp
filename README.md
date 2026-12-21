@@ -4,6 +4,8 @@
 
 # Klype AI MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-shruti12xt-klype-mcp-65560b49/badge.svg)](https://www.tensorblock.co/mcp/servers/github-shruti12xt-klype-mcp-65560b49)
+
 Klype is a voice and context layer for GTM teams. It stores a company's product, buyer and voice context once, measures how a real person writes, and makes every AI-drafted post or message sound like that person before it goes out. Nothing publishes without the owner's approval.
 
 This is the remote MCP server for Klype. Connect it to Claude, ChatGPT, Cursor, n8n or any MCP client and your agents can draft in your voice, check any text against it, and keep an approval record.
