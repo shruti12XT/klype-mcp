@@ -30,7 +30,7 @@ Fifteen tools. Every result has a short summary, structured data and a `next` hi
 | `get_gtm_plan` | Reads the saved GTM plan (ICP, positioning, channels, timeline) and whether the next plan is free. | context:read | yes |
 | `generate_gtm_plan` | Builds and saves a GTM plan with a 14-day timeline. Free for the first plan, credits after. | drafts:write | no |
 | `capture_to_post` | Turns a video link or a pasted transcript into a draft for a chosen platform. | drafts:write | no |
-| `distribute_post` | Repurposes an approved post into other formats, matched communities and email follow-ups. | drafts:write | no |
+| `repurpose_post` | Repurposes an approved post into other formats, matched communities and email follow-ups. | drafts:write | no |
 | `get_calendar` | Calendar posts and drafts for a date range. | context:read | yes |
 | `plan_fortnight` | Proposes dated post slots for the next 14 days. Saves nothing. | drafts:write | no |
 | `schedule_draft` | Places a draft on a day in the calendar plan. The post stays a draft. | drafts:write | no |
@@ -44,7 +44,7 @@ Three focused connectors run on the same server, OAuth and Klype account. Each h
 
 | Plugin | Endpoint | Tools | Access |
 | --- | --- | --- | --- |
-| Klype Check | `/api/v1/mcp/check` | `review_draft`, `get_workspace_context`, `list_workspaces` | Free |
+| Klype Check | `/api/v1/mcp/check` | `check_post` (no account), `review_draft`, `get_workspace_context`, `list_workspaces` | Free |
 | Klype Voice | `/api/v1/mcp/voice` | `draft_post`, `review_draft`, `get_workspace_context`, `list_workspaces`, `approve_draft`, `list_approvals` | Requires a Klype plan |
 | Klype GTM Planner | `/api/v1/mcp/planner` | `get_todays_plan`, `get_performance_insights`, `get_workspace_context`, `list_workspaces` | Requires a Klype plan |
 
