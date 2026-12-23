@@ -1,7 +1,7 @@
 {
   "name": "klype-voice",
-  "version": "1.0.0",
-  "description": "Draft posts in your own measured voice, check them and record your approval.",
+  "version": "1.1.0",
+  "description": "Write LinkedIn posts in your own voice, check them against your facts and keep a record of what you approved.",
   "author": {
     "name": "Shruti Kaushik",
     "email": "shruti@klype.ai"
@@ -11,9 +11,11 @@
   "license": "MIT",
   "keywords": [
     "klype",
-    "mcp",
-    "gtm",
-    "linkedin"
+    "linkedin",
+    "linkedin-post",
+    "ghostwriting",
+    "voice",
+    "content"
   ],
   "icon": ".claude-plugin/icon.png",
   "privacyPolicyUrl": "https://klype.ai/privacy/"

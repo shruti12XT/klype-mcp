@@ -2,28 +2,49 @@
 
 Ready to paste into each directory form. Endpoints are on the same Klype server and the same Klype account. Klype never publishes, schedules or sends.
 
+## Klype (main connector)
+
+- **Name:** Klype: LinkedIn posts and go-to-market plan
+- **One line:** Write LinkedIn posts in your own voice, build a go-to-market plan, turn videos into posts and see what to do today.
+- **Description:** Klype is a marketing assistant for B2B founders and small teams, inside Claude.
+
+  Ask it to:
+  - write a LinkedIn, X or Reddit post in your own voice, from a rough note
+  - turn a YouTube video, podcast or transcript into posts
+  - build a go-to-market plan: who to sell to, what to say, where to say it, and a 14-day timeline
+  - tell you what to post, draft or approve today
+  - check a draft against your voice and your facts before you publish
+  - plan the next two weeks of posts and put drafts on your calendar
+  - show which of your posts have worked best
+
+  Klype keeps your company's product, buyer and voice in one place, so you do not explain your business again in every chat. Your first go-to-market plan is free.
+
+  Klype never publishes, schedules for publishing or sends anything from Claude. Every result is a draft or a plan for you to use.
+- **Example prompts:**
+  1. Write a LinkedIn post about what we learned from our last customer call, in my voice.
+  2. Build a go-to-market plan for my startup. We sell scheduling software to dental clinics.
+  3. Turn this YouTube video into a LinkedIn post.
+  4. What should I post today?
+- **Endpoint:** https://api.klype.ai/api/v1/mcp
+
 ## Klype Check
 
 - **Name:** Klype Check
-- **One line:** Check any draft against your saved voice and facts before it goes out.
-- **Description (under 300 characters):** Paste a post, email or message and get a 0-100 score, a verdict (ready, needs changes, blocked) and specific fixes, checked against your saved voice, product facts and publishing rules. Works with any Klype account. Nothing is published or sent.
+- **One line:** Check a LinkedIn post before it goes out: a score out of 100, what reads as AI-written, and one fix per problem. The basic check needs no account.
 - **Example prompts:**
-  1. Check this LinkedIn draft against my Klype voice before I post it.
-  2. Does this cold email sound like me? What would you fix?
-  3. Review this launch post for claims I have not backed up with facts.
-- **Pricing text:** Free
+  1. Does this LinkedIn post sound like AI? What would you change?
+  2. Score this draft before I post it.
+  3. Check this post against my own voice in Klype.
 - **Endpoint:** https://api.klype.ai/api/v1/mcp/check
 
 ## Klype Voice
 
 - **Name:** Klype Voice
-- **One line:** Draft posts in your own measured voice, then check and approve them.
-- **Description (under 300 characters):** Writes posts grounded in your saved voice, product facts and buyer, checks each draft before it goes out, and records your approval. Also shows your approval record. Klype drafts only; you publish. Needs a Klype account with a plan or trial.
+- **One line:** Write LinkedIn posts in your own voice, check them against your facts and keep a record of what you approved.
 - **Example prompts:**
-  1. Draft a LinkedIn post about what we learned from our last customer call, in my voice.
-  2. Write three versions of a post on why founders should own their pipeline, then check the best one.
-  3. I approve the checked draft. Record it and show my recent approvals.
-- **Pricing text:** Requires a Klype plan
+  1. Write a LinkedIn post about our last customer call, in my voice.
+  2. Rewrite this post so it sounds like me.
+  3. Record my approval of this draft.
 - **Endpoint:** https://api.klype.ai/api/v1/mcp/voice
 
 ## Klype GTM Planner

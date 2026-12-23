@@ -1,7 +1,7 @@
 {
   "name": "klype-check",
-  "version": "1.0.0",
-  "description": "Check any draft against your saved voice and facts before it goes out.",
+  "version": "1.1.0",
+  "description": "Check a LinkedIn post before it goes out: a score out of 100, what reads as AI-written, and one fix per problem. The basic check needs no account.",
   "author": {
     "name": "Shruti Kaushik",
     "email": "shruti@klype.ai"
@@ -11,9 +11,11 @@
   "license": "MIT",
   "keywords": [
     "klype",
-    "mcp",
-    "gtm",
-    "linkedin"
+    "linkedin",
+    "linkedin-post",
+    "writing",
+    "humanizer",
+    "post-checker"
   ],
   "icon": ".claude-plugin/icon.png",
   "privacyPolicyUrl": "https://klype.ai/privacy/"
